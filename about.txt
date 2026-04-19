@@ -1,3 +1,4 @@
-I am Dharshini.
-Learning coding.
+Hi, I am Dharshini.
+I am learning programming.
 I love Java.
+I love coding.
